@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: example-app-dynamic
+  title: example-app-dynamic
+spec:
+  lifecycle: experimental
+  type: backstage-frontend
+  owner: framework-maintainers

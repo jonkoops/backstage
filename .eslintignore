@@ -11,4 +11,6 @@
 **/workspaces/**
 **/templates/**
 **/sample-templates/**
+perf/dynamic-frontend/plugins/**
+perf/dynamic-frontend/dist/**
 playwright.config.ts

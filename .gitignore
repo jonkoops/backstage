@@ -191,3 +191,10 @@ dist-storybook/
 # Personal allow patterns etc
 .claude/settings.local.json
 .claude/worktrees/
+
+# Dynamic frontend performance harness output
+/perf/dynamic-frontend/plugins/
+/perf/dynamic-frontend/dist/
+/perf/dynamic-frontend/node_modules/
+/perf/dynamic-frontend/yarn.lock
+/perf/dynamic-frontend/.yarn/

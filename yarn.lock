@@ -1888,7 +1888,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@backstage/backend-dynamic-feature-service@workspace:packages/backend-dynamic-feature-service":
+"@backstage/backend-dynamic-feature-service@workspace:^, @backstage/backend-dynamic-feature-service@workspace:packages/backend-dynamic-feature-service":
   version: 0.0.0-use.local
   resolution: "@backstage/backend-dynamic-feature-service@workspace:packages/backend-dynamic-feature-service"
   dependencies:
@@ -3204,7 +3204,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@backstage/frontend-dynamic-feature-loader@workspace:packages/frontend-dynamic-feature-loader":
+"@backstage/frontend-dynamic-feature-loader@workspace:^, @backstage/frontend-dynamic-feature-loader@workspace:packages/frontend-dynamic-feature-loader":
   version: 0.0.0-use.local
   resolution: "@backstage/frontend-dynamic-feature-loader@workspace:packages/frontend-dynamic-feature-loader"
   dependencies:
@@ -27736,6 +27736,25 @@ __metadata:
   languageName: node
   linkType: hard
 
+"example-app-dynamic@workspace:packages/app-dynamic":
+  version: 0.0.0-use.local
+  resolution: "example-app-dynamic@workspace:packages/app-dynamic"
+  dependencies:
+    "@backstage/cli": "workspace:^"
+    "@backstage/frontend-defaults": "workspace:^"
+    "@backstage/frontend-dynamic-feature-loader": "workspace:^"
+    "@backstage/frontend-plugin-api": "workspace:^"
+    "@backstage/plugin-app-react": "workspace:^"
+    "@backstage/ui": "workspace:^"
+    "@types/react": "npm:*"
+    "@types/react-dom": "npm:*"
+    react: "npm:^18.0.2"
+    react-dom: "npm:^18.0.2"
+    react-router: "npm:^6.30.2"
+    react-router-dom: "npm:^6.30.2"
+  languageName: unknown
+  linkType: soft
+
 "example-app-legacy@workspace:packages/app-legacy":
   version: 0.0.0-use.local
   resolution: "example-app-legacy@workspace:packages/app-legacy"
@@ -27883,6 +27902,17 @@ __metadata:
     react-router-dom: "npm:^6.30.2"
     react-use: "npm:^17.2.4"
     zen-observable: "npm:^0.10.0"
+  languageName: unknown
+  linkType: soft
+
+"example-backend-dynamic@workspace:packages/backend-dynamic":
+  version: 0.0.0-use.local
+  resolution: "example-backend-dynamic@workspace:packages/backend-dynamic"
+  dependencies:
+    "@backstage/backend-defaults": "workspace:^"
+    "@backstage/backend-dynamic-feature-service": "workspace:^"
+    "@backstage/cli": "workspace:^"
+    better-sqlite3: "npm:^12.0.0"
   languageName: unknown
   linkType: soft
 

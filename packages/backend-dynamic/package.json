@@ -1,0 +1,35 @@
+{
+  "name": "example-backend-dynamic",
+  "version": "0.0.0",
+  "private": true,
+  "backstage": {
+    "role": "backend"
+  },
+  "homepage": "https://backstage.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/backstage/backstage",
+    "directory": "packages/backend-dynamic"
+  },
+  "license": "Apache-2.0",
+  "main": "dist/index.cjs.js",
+  "types": "src/index.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "backstage-cli package build",
+    "clean": "backstage-cli package clean",
+    "lint": "backstage-cli package lint",
+    "start": "mkdir -p ../../perf/dynamic-frontend/dist && backstage-cli package start --config ../../perf/dynamic-frontend/app-config.dynamic.yaml",
+    "test": "backstage-cli package test"
+  },
+  "dependencies": {
+    "@backstage/backend-defaults": "workspace:^",
+    "@backstage/backend-dynamic-feature-service": "workspace:^",
+    "better-sqlite3": "^12.0.0"
+  },
+  "devDependencies": {
+    "@backstage/cli": "workspace:^"
+  }
+}

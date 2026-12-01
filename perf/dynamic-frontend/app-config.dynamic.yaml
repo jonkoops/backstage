@@ -1,0 +1,28 @@
+# Config for the dynamic frontend performance host.
+# Paths are resolved from the Backstage repository root.
+#
+# This file is not named app-config.yaml. Plugin bundles run from
+# perf/dynamic-frontend and would otherwise load this file into every remote.
+app:
+  title: Dynamic plugin performance
+  baseUrl: http://localhost:3000
+  packageName: example-app-dynamic
+  # The built-in sign-in page waits on the auth backend. The host replaces it
+  # with a local guest identity so measurements start at the app shell.
+  extensions:
+    - sign-in-page:app: false
+
+backend:
+  baseUrl: http://localhost:7007
+  listen:
+    port: 7007
+  cors:
+    origin: http://localhost:3000
+    methods: [GET, HEAD, PATCH, POST, PUT, DELETE]
+    credentials: true
+  database:
+    client: better-sqlite3
+    connection: ':memory:'
+
+dynamicPlugins:
+  rootDirectory: perf/dynamic-frontend/dist

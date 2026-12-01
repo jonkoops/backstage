@@ -31,3 +31,7 @@ ADOPTERS.md
 
 # generated OpenAPI clients and routers, kept as emitted by repo-tools
 **/src/schema/openapi/generated/**
+
+# generated dynamic frontend performance plugins and bundles
+perf/dynamic-frontend/plugins
+perf/dynamic-frontend/dist

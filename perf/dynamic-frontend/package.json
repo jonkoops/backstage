@@ -1,0 +1,12 @@
+{
+  "name": "dynamic-frontend-perf",
+  "version": "0.0.0",
+  "description": "Nested workspace root for generated dynamic frontend performance plugins. Not part of the Backstage repo workspaces.",
+  "private": true,
+  "workspaces": [
+    "plugins/*"
+  ],
+  "devDependencies": {
+    "@backstage/cli-defaults": "0.1.9-next.0"
+  }
+}
